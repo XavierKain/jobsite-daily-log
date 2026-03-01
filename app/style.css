@@ -1,0 +1,103 @@
+/* Signature pad */
+#signature-pad {
+  border: 2px dashed #cbd5e1;
+  border-radius: 0.5rem;
+  cursor: crosshair;
+  touch-action: none;
+  background: #fff;
+}
+
+#signature-pad.signing {
+  border-color: #f97316;
+}
+
+/* Photo thumbnails */
+.photo-thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 2px solid #e2e8f0;
+}
+
+/* Offline badge */
+.offline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-weight: 600;
+}
+
+.offline-badge.online {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.offline-badge.offline {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Worker row */
+.worker-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.worker-row input {
+  flex: 1;
+}
+
+.worker-row input:last-of-type {
+  max-width: 80px;
+}
+
+/* Report card in list */
+.report-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.report-card:hover {
+  border-color: #f97316;
+}
+
+/* Views */
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
+
+/* Toast notification */
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1e293b;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  z-index: 100;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.toast.show {
+  opacity: 1;
+}

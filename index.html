@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobsite Daily Log — Construction Daily Reports in 5 Minutes</title>
+  <meta name="description" content="Generate professional construction daily reports from the field. Offline-first PWA. No subscription — $25 one-time. Replace Raken, Procore daily logs.">
+  <link rel="canonical" href="https://xavierkain.github.io/jobsite-daily-log/">
+  <meta property="og:title" content="Jobsite Daily Log — Construction Daily Reports in 5 Minutes">
+  <meta property="og:description" content="Offline-first PWA for construction daily reports. Fill a form, get a PDF. $25 one-time.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xavierkain.github.io/jobsite-daily-log/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#f97316',
+            'brand-dark': '#ea580c',
+            slate: { 800: '#1e293b', 700: '#334155', 600: '#475569', 900: '#0f172a' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans">
+
+  <!-- Nav -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="/" class="flex items-center gap-2 font-bold text-lg text-slate-900">
+        <span class="bg-brand text-white rounded px-2 py-0.5 text-sm">JDL</span>
+        Jobsite Daily Log
+      </a>
+      <div class="flex items-center gap-4">
+        <a href="/blog/" class="text-sm text-slate-600 hover:text-slate-900 hidden sm:inline">Blog</a>
+        <a href="https://gumroad.com/l/jobsite-daily-log" class="bg-brand hover:bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Buy — $25</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-slate-900 text-white">
+    <div class="max-w-5xl mx-auto px-4 py-20 md:py-28 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+        Your Construction Daily Report<br>in <span class="text-brand">5 Minutes</span>. Forever.
+      </h1>
+      <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-8">
+        Fill a form on your phone. Get a professional PDF. Works offline on any jobsite. No monthly fees.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://gumroad.com/l/jobsite-daily-log" class="bg-brand hover:bg-brand-dark text-white font-bold px-8 py-4 rounded-xl text-lg transition shadow-lg shadow-orange-500/25">
+          Buy on Gumroad — $25 one-time
+        </a>
+        <a href="/app/" class="border border-slate-600 hover:border-slate-400 text-slate-300 hover:text-white font-semibold px-8 py-4 rounded-xl text-lg transition">
+          Try the App
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain Point -->
+  <section class="bg-slate-100 border-y border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 py-12 text-center">
+      <p class="text-xl md:text-2xl font-semibold text-slate-700">
+        Raken costs <span class="text-red-600 font-bold">$66/month</span>. You need to fill a form and get a PDF.
+        <span class="text-brand font-bold">That's it.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Everything you need. Nothing you don't.</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Works Offline</h3>
+          <p class="text-slate-600">No signal on the jobsite? No problem. The app works 100% offline. Your data stays on your device.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Professional PDFs</h3>
+          <p class="text-slate-600">Generate clean, branded PDF reports with your company logo, photos, weather data, and digital signatures.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Photos & Signatures</h3>
+          <p class="text-slate-600">Attach up to 5 photos per report. Sign off on the built-in signature pad. Everything embeds right in the PDF.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">$25 One-Time</h3>
+          <p class="text-slate-600">No subscriptions. No per-user fees. Pay once, use forever. Updates included.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Weather Tracking</h3>
+          <p class="text-slate-600">Log weather conditions and temperature for every shift. Important for delays and insurance claims.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Crew Tracking</h3>
+          <p class="text-slate-600">Log every worker on site with their hours. Track labor across shifts for payroll and compliance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="bg-slate-50 py-16 md:py-24 border-y border-slate-200">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">How it works</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="w-14 h-14 bg-brand text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+          <h3 class="font-bold text-lg mb-2">Fill the Form</h3>
+          <p class="text-slate-600">Open the app on your phone. Fill in crew, work done, materials, weather, and snap a few photos.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 bg-brand text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+          <h3 class="font-bold text-lg mb-2">Sign & Save</h3>
+          <p class="text-slate-600">Sign with your finger on the signature pad. Save the report — it's stored locally on your device.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 bg-brand text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+          <h3 class="font-bold text-lg mb-2">Download PDF</h3>
+          <p class="text-slate-600">Generate a professional PDF with your logo, photos, and all the details. Email it to the GC or owner.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-8">What contractors say</h2>
+      <blockquote class="bg-slate-50 border border-slate-200 rounded-xl p-8">
+        <p class="text-lg text-slate-700 italic mb-4">"I was paying Raken $66/month and barely using half the features. This does exactly what I need — fill out the daily log and hand the GC a PDF. Took me 5 minutes to switch."</p>
+        <footer class="text-slate-500 font-medium">— Mike R., Framing Contractor, Austin TX</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="bg-slate-900 text-white py-16 md:py-24">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Simple pricing. No surprises.</h2>
+      <p class="text-slate-400 mb-8">One price. Unlimited reports. No subscriptions.</p>
+      <div class="bg-slate-800 border border-slate-700 rounded-2xl p-8 max-w-sm mx-auto">
+        <div class="text-5xl font-extrabold mb-2">$25</div>
+        <div class="text-slate-400 mb-6">one-time payment</div>
+        <ul class="text-left text-slate-300 space-y-3 mb-8">
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Unlimited daily reports</li>
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> PDF generation with photos</li>
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Works offline</li>
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Signature pad</li>
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Company logo on reports</li>
+          <li class="flex items-center gap-2"><svg class="w-5 h-5 text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Free updates</li>
+        </ul>
+        <a href="https://gumroad.com/l/jobsite-daily-log" class="block bg-brand hover:bg-brand-dark text-white font-bold py-4 rounded-xl text-lg transition shadow-lg shadow-orange-500/25">
+          Buy on Gumroad — $25
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 border-t border-slate-800 text-slate-500 py-8">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+      <p>&copy; 2026 Jobsite Daily Log. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="/app/" class="hover:text-slate-300">App</a>
+        <a href="/blog/" class="hover:text-slate-300">Blog</a>
+        <a href="https://gumroad.com/l/jobsite-daily-log" class="hover:text-slate-300">Buy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
